@@ -7,9 +7,9 @@
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
+  <!-- CABEÇALHO SEM A IMAGEM -->
   <header class="topo">
-    <a class="logo" href="/" style="display: flex; align-items: center;">
-      <img src="/imgs/logo.png" alt="Banho e Tosa" style="height: 40px; margin-right: 8px;">
+    <a class="logo" href="/">
       <span>Banho e Tosa</span>
     </a>
     <nav><a href="/admin.html">Admin</a></nav>
@@ -55,15 +55,17 @@
     </form>
   </main>
 
-  <!-- CRÉDITO / RODAPÉ -->
+  <!-- RODAPÉ COM A IMAGEM AO LADO DOS CRÉDITOS -->
   <footer class="rodape-credito">
     <p>© 2026 Banho e Tosa - Todos os direitos reservados.</p>
     
     <div class="credito-dev">
       <span>Desenvolvido por</span>
-      <!-- Se você tiver uma imagem, descomente a linha abaixo e coloque o caminho correto -->
-      <!-- <img src="/imgs/sua-logo-dev.png" alt="Sua Logo" style="height: 24px; margin-top: 4px;"> -->
-      <strong>Seu Nome / Sua Agência</strong>
+      <!-- Imagem e Nome lado a lado -->
+      <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 5px;">
+        <img src="/imgs/logo.png" alt="Logo" style="height: 30px; object-fit: contain;">
+        <strong>Seu Nome / Sua Agência</strong>
+      </div>
     </div>
   </footer>
 
