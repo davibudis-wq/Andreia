@@ -2,7 +2,7 @@ const $ = (s) => document.querySelector(s);
 let servicos = [], servicoId = null;
 
 // ⚠️ ALTERE AQUI O NÚMERO DO WHATSAPP DO BANHO E TOSA (formato: 55 + DDD + número)
-const WHATSAPP_LOJA = "5516988300194";
+const WHATSAPP_LOJA = "5516993082516";
 
 function hojeISO() {
   const d = new Date();
