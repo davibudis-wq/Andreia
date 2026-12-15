@@ -5,9 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Banho e Tosa — Agendamento</title>
   <link rel="stylesheet" href="/css/style.css">
+  <style>
+    /* ESTILOS EXTRAS PARA AS IMAGENS */
+    .hero {
+      /* Imagem 1 como fundo do topo */
+      background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTC68osk8tpf56EvKX5nSB-tHHT-eTcz2O121253HXtQ&s=10');
+      background-size: cover;
+      background-position: center;
+      padding: 50px 20px;
+      border-radius: 16px;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    /* Galeria de fotos */
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .galeria img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: var(--sombra);
+      transition: transform 0.2s;
+    }
+    .galeria img:hover {
+      transform: scale(1.03);
+    }
+  </style>
 </head>
 <body>
-  <!-- CABEÇALHO SEM A IMAGEM -->
+  <!-- CABEÇALHO -->
   <header class="topo">
     <a class="logo" href="/">
       <span>Banho e Tosa</span>
@@ -16,9 +48,17 @@
   </header>
   
   <main class="container">
+    <!-- HERO COM IMAGEM DE FUNDO -->
     <section class="hero">
       <h1>Agende o banho & tosa do seu pet</h1>
       <p>Escolha o serviço, a data e pronto. Você recebe a confirmação no WhatsApp. 🐶</p>
+    </section>
+
+    <!-- GALERIA DE FOTOS (As outras 3 imagens) -->
+    <section class="galeria">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjXLq1npxeiSHtxx9H7o3J0mlDzxgfqrw-SCQLT3mGvA&s=10" alt="Cachorro sendo cuidado">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ1xQEmNzdbxBvV1OugOvM0Pk-5o4UEPFqkuvMdtFP7Q&s=10" alt="Pet shop">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk01L95mYNLxaTBOiKEbj8yJ-PzNpS7I2cuhiwIyDLiQ&s=10" alt="Banho e tosa">
     </section>
 
     <form id="form" class="card">
@@ -61,10 +101,9 @@
     
     <div class="credito-dev">
       <span>Desenvolvido por</span>
-      <!-- Imagem e Nome lado a lado -->
       <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 5px;">
         <img src="/imgs/logo.png" alt="Logo" style="height: 30px; object-fit: contain;">
-        <strong>Seu Nome / Sua Agência</strong>
+        <strong>Placeholder</strong>
       </div>
     </div>
   </footer>
